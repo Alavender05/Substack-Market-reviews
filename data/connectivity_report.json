@@ -1,15 +1,15 @@
 {
-  "run_id": "2026-11-28T02:34:53Z",
+  "run_id": "2026-11-29T01:10:45Z",
   "dns_checks": [
     {
       "host": "github.com",
       "ok": true,
-      "ip": "48.200.82.112"
+      "ip": "4.236.95.112"
     },
     {
       "host": "substack.com",
       "ok": true,
-      "ip": "172.64.150.56"
+      "ip": "104.18.37.200"
     },
     {
       "host": "newsletter.doomberg.com",
@@ -31,11 +31,11 @@
     },
     {
       "url": "https://substack.com",
-      "ok": true,
-      "status_code": 200,
+      "ok": false,
+      "status_code": 403,
       "final_url": "https://substack.com/"
     }
   ],
-  "core_status": "ok",
-  "failure_stage": null
+  "core_status": "degraded",
+  "failure_stage": "preflight_http"
 }
