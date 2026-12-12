@@ -1,7 +1,7 @@
 {
-  "run_id": "2026-12-11T10:05:29Z",
-  "started_at": "2026-12-11T10:05:29Z",
-  "finished_at": "2026-12-11T10:05:29Z",
+  "run_id": "2026-12-12T10:29:07Z",
+  "started_at": "2026-12-12T10:29:07Z",
+  "finished_at": "2026-12-12T10:29:07Z",
   "run_status": "degraded",
   "failure_stage": "preflight_http",
   "completed": true,
