@@ -1,10 +1,10 @@
 {
-  "run_id": "2026-12-16T09:10:19Z",
+  "run_id": "2026-12-17T01:22:09Z",
   "dns_checks": [
     {
       "host": "github.com",
       "ok": true,
-      "ip": "140.82.114.4"
+      "ip": "140.82.113.4"
     },
     {
       "host": "substack.com",
