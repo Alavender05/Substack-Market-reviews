@@ -1,10 +1,10 @@
 {
-  "run_id": "2026-12-22T02:01:51Z",
+  "run_id": "2026-12-23T00:18:53Z",
   "dns_checks": [
     {
       "host": "github.com",
       "ok": true,
-      "ip": "57.166.80.144"
+      "ip": "48.200.82.112"
     },
     {
       "host": "substack.com",
@@ -19,7 +19,7 @@
     {
       "host": "www.hfir.com",
       "ok": true,
-      "ip": "104.18.36.24"
+      "ip": "172.64.151.232"
     }
   ],
   "http_checks": [
