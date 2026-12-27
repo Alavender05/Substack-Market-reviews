@@ -1,10 +1,10 @@
 {
-  "run_id": "2026-12-26T23:30:53Z",
+  "run_id": "2026-12-27T23:39:48Z",
   "dns_checks": [
     {
       "host": "github.com",
       "ok": true,
-      "ip": "48.202.10.80"
+      "ip": "40.121.125.144"
     },
     {
       "host": "substack.com",
@@ -14,12 +14,12 @@
     {
       "host": "newsletter.doomberg.com",
       "ok": true,
-      "ip": "172.67.204.47"
+      "ip": "104.21.22.103"
     },
     {
       "host": "www.hfir.com",
       "ok": true,
-      "ip": "104.18.36.24"
+      "ip": "172.64.151.232"
     }
   ],
   "http_checks": [
