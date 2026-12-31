@@ -1,10 +1,10 @@
 {
-  "run_id": "2026-12-30T01:16:33Z",
+  "run_id": "2026-12-31T00:58:37Z",
   "dns_checks": [
     {
       "host": "github.com",
       "ok": true,
-      "ip": "140.82.112.3"
+      "ip": "20.64.190.225"
     },
     {
       "host": "substack.com",
@@ -19,7 +19,7 @@
     {
       "host": "www.hfir.com",
       "ok": true,
-      "ip": "104.18.36.24"
+      "ip": "172.64.151.232"
     }
   ],
   "http_checks": [
@@ -31,11 +31,11 @@
     },
     {
       "url": "https://substack.com",
-      "ok": false,
-      "status_code": 403,
+      "ok": true,
+      "status_code": 200,
       "final_url": "https://substack.com/"
     }
   ],
-  "core_status": "degraded",
-  "failure_stage": "preflight_http"
+  "core_status": "ok",
+  "failure_stage": null
 }
